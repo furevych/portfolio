@@ -3,74 +3,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Taras Furevych - Portfolio</title>
-    <link rel="stylesheet" href="styles.css"> <!-- Link to your CSS file -->
+    <title>Taras Furevych — Portfolio</title>
+    <meta name="description" content="Portfolio of Taras Furevych: operations, e-commerce, and data analytics projects.">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <div class="container">
-            <h2>Taras Furevych</h2>
-            <nav>
-                <ul>
-                    <li><a href="#projects">Portfolio</a></li>
-                    <li><a href="resume.docx">Resume</a></li>
-                </ul>    
+            <a class="brand" href="index.html">Taras Furevych</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="index.html#projects">Projects</a>
+                <a href="experience.html">Experience</a>
+                <a href="resume.pdf">Resume</a>
+                <a href="index.html#contact">Contact</a>
             </nav>
         </div>
     </header>
+
     <main>
-        <section id="projects" class="container">
-            <h2>Projects and Experience</h2>
-
-           
-            <a href="projects.html" class="project-link">
-                <div class="project">
-                    <img src="aa.jpg" alt="Project 3" class="project-img">
-                    <div class="project-details">
-                        <h3>Data Analytics Projects</h3>
-                        <p>An overview of one my data analytics project using Python (pandas, matplotlib), spreadsheets  >></p>
+        <section class="hero">
+            <div class="container hero-inner">
+                <img src="profile.jpg" alt="Taras Furevych" class="profile-img" width="160" height="160">
+                <div>
+                    <p class="eyebrow">Operations &middot; E-commerce &middot; Data</p>
+                    <h1>Taras Furevych</h1>
+                    <p class="lead">Over 9 years in sales, e-commerce, and business operations. I use data analysis, software tools, and programming to optimize workflows and support decisions &mdash; from running web stores and warehouses to building inventory systems. Based in Brooklyn, NY. Bilingual in Ukrainian and Russian.</p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="#projects">View projects</a>
+                        <a class="btn" href="resume.pdf">Resume (PDF)</a>
+                        <a class="btn" href="https://www.linkedin.com/in/taras-furevych" target="_blank" rel="noopener">LinkedIn</a>
                     </div>
                 </div>
-            <a href="experience.html" class="project-link">
-                <div class="project">
-                    <img src="ee.jpg" alt="experience" class="project-img">
-                    <div class="project-details">
-                        <h3>Experience And Education</h3>
-                        <p>A summary of my professional experience in sales, entrepreneurship, and more >></p>
-                    </div>
-                </div>
-            </a>
-            <a href="https://naturalintelligence.pythonanywhere.com/" class="project-link">
-                <div class="project">
-                    <img src="mywebapps.jpg" alt="Project 1" class="project-img">
-                    <div class="project-details">
-                        <h3>My Web Apps</h3>
-                        <p>Click to explore my web applications >></p>
-                    </div>
-                </div>
-            </a>    
-        </section>
-
-        <section id="about" class="container">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <img src="profile.jpg" alt="Profile Picture" class="profile-img">
-                <p>Professional with over 9 years of experience in sales, e-commerce, and business operations. Skilled in applying
-data analysis, software tools, and programming to optimize workflows and support decision-making. Experienced
-in managing web stores and warehouses, coordinating logistics, and providing reliable customer service. Capable
-of maintaining accuracy and professionalism in dynamic, high-pressure situations. Bilingual in Ukrainian and
-Russian.</p>
             </div>
         </section>
 
-        <section id="contact" class="container">
-            <h2>Contact Me</h2>
-            <p><a href="https://www.linkedin.com/in/taras-furevych" target="_blank">LinkedIn</a></p>
+        <section id="projects">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="card-grid">
+                    <a class="card" href="astra-supplies.html">
+                        <div class="card-head">
+                            <span class="card-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></span>
+                            <h3>Astra Supplies <span class="badge">New</span></h3>
+                        </div>
+                        <p>A purpose-built inventory database and internal logistics tool for a vascular clinic: stock, receiving, and warehouse-to-office supply requests. First working version delivered in several days.</p>
+                        <ul class="tags"><li>Inventory database</li><li>Logistics</li><li>Google Sheets sync</li><li>2026</li></ul>
+                        <span class="more">Read the case study &rarr;</span>
+                    </a>
+                    <a class="card" href="analytics.html">
+                        <div class="card-head">
+                            <img src="aa.jpg" alt="" class="card-thumb" width="56" height="56">
+                            <h3>State Financial Overview</h3>
+                        </div>
+                        <p>Household income versus major living costs across U.S. states, with reusable Python functions for cleaning, merging, scoring, and visualizing public datasets.</p>
+                        <ul class="tags"><li>Python</li><li>pandas</li><li>matplotlib</li><li>2024</li></ul>
+                        <span class="more">Read the case study &rarr;</span>
+                    </a>
+                    <a class="card" href="https://naturalintelligence.pythonanywhere.com/" target="_blank" rel="noopener">
+                        <div class="card-head">
+                            <img src="mywebapps.jpg" alt="" class="card-thumb" width="56" height="56">
+                            <h3>My Web Apps</h3>
+                        </div>
+                        <p>A collection of small web applications I built and host on PythonAnywhere.</p>
+                        <ul class="tags"><li>Python</li><li>Web</li></ul>
+                        <span class="more">Open the apps &rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <div class="container">
+                <h2>Experience &amp; education</h2>
+                <div class="card-grid">
+                    <a class="card" href="experience.html">
+                        <div class="card-head">
+                            <img src="ee.jpg" alt="" class="card-thumb" width="56" height="56">
+                            <h3>Professional experience</h3>
+                        </div>
+                        <p>Diagnostic equipment technician in New York; founder of the Honest Market e-commerce business (2015&ndash;2022); advertising sales before that.</p>
+                        <span class="more">See the full history &rarr;</span>
+                    </a>
+                    <a class="card" href="experience.html#education">
+                        <div class="card-head">
+                            <span class="card-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg></span>
+                            <h3>Education &amp; certificates</h3>
+                        </div>
+                        <p>Google Advanced Data Analytics (2025) and Google Data Analytics (2024) certificates; bachelor&rsquo;s degree in International Economics.</p>
+                        <span class="more">View certificates &rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Contact</h2>
+                <p class="muted">The quickest way to reach me is LinkedIn or email.</p>
+                <div class="actions">
+                    <a class="btn btn-primary" href="https://www.linkedin.com/in/taras-furevych" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="btn" href="mailto:t.furevych@gmail.com">t.furevych@gmail.com</a>
+                    <a class="btn" href="resume.docx">Resume (Word)</a>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2024 Taras Furevych</p>
+    <footer class="site-footer">
+        <div class="container">
+            <span>&copy; 2026 Taras Furevych</span>
+            <span><a href="https://www.linkedin.com/in/taras-furevych" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://github.com/furevych" target="_blank" rel="noopener">GitHub</a> &middot; <a href="mailto:t.furevych@gmail.com">Email</a></span>
+        </div>
     </footer>
 </body>
 </html>

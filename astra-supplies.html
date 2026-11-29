@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astra Supplies — Taras Furevych</title>
+    <meta name="description" content="Case study: a purpose-built inventory database and internal logistics tool for a vascular clinic.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="index.html">Taras Furevych</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="index.html#projects" aria-current="page">Projects</a>
+                <a href="experience.html">Experience</a>
+                <a href="resume.pdf">Resume</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">Case study &middot; 2026</p>
+                <h1>Astra Supplies: clinic inventory &amp; internal logistics</h1>
+                <p class="lead">The task was to create a very particular inventory database for a vascular clinic and to manage its internal logistics and warehouse-to-office supply operations. The first working version was implemented in only several days.</p>
+                <dl class="facts">
+                    <div class="fact"><dt>Client</dt><dd>Astra Vascular, New York</dd></div>
+                    <div class="fact"><dt>My role</dt><dd>Inventory design, logistics, development</dd></div>
+                    <div class="fact"><dt>Timeline</dt><dd>Several days to a working version</dd></div>
+                    <div class="fact"><dt>Tools</dt><dd>Node.js, SQLite, Google Sheets, AWS</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2>The task</h2>
+                <div class="block">
+                    <p>Clinic supplies are not ordinary stock. Many items look alike, arrive in boxes with generic labels, and differ only by a size code, and the same item has to be tracked across a central warehouse and several offices. The inventory needed its own structure.</p>
+                    <ul>
+                        <li>Build an inventory database shaped around how the clinic actually names, stores, and uses its supplies.</li>
+                        <li>Organize internal logistics: how supplies move from the warehouse to the offices and how staff ask for what they need.</li>
+                        <li>Keep it simple enough for staff to use on a phone or tablet between patients.</li>
+                    </ul>
+                </div>
+
+                <h2>What I built</h2>
+                <div class="block">
+                    <ul>
+                        <li><strong>A precise item catalog.</strong> Every supply has a clear name and its own parameters (type, size, code), so a box labeled only with a manufacturer code is recorded as the specific device it is.</li>
+                        <li><strong>Stock operations in one place.</strong> Counting, receiving deliveries, and transfers between locations.</li>
+                        <li><strong>A two-step request flow.</strong> Staff request an item from the central warehouse and mark it received; unavailable items get a status and a note on when to expect them.</li>
+                        <li><strong>Two access levels.</strong> A staff mode for everyday stock work and an admin mode for changing item names and parameters.</li>
+                        <li><strong>Google Sheets sync.</strong> Stock changes appear in a shared sheet, and new records added in the sheet become items in the app.</li>
+                    </ul>
+                    <ol class="flow" aria-label="Supply flow">
+                        <li><strong>Request</strong>Office asks the warehouse for an item</li>
+                        <li><strong>Receive</strong>Delivery is checked into stock</li>
+                        <li><strong>Count</strong>Stock levels are verified on site</li>
+                        <li><strong>Sync</strong>The shared sheet stays up to date</li>
+                    </ol>
+                </div>
+
+                <h2>How it was done so quickly</h2>
+                <div class="block">
+                    <p>I started from the warehouse and supply routines I already knew from running my own e-commerce warehouse, mapped the clinic&rsquo;s real process first, and only then turned it into data structure and screens. Development was AI-assisted, with each change tested on a local copy before going to the clinic&rsquo;s developer for deployment. That kept the cycle from idea to working feature very short.</p>
+                </div>
+
+                <h2>Result</h2>
+                <div class="block">
+                    <ul>
+                        <li>A working inventory and supply-request tool in several days instead of a long custom-software project.</li>
+                        <li>Supplies recorded under exact names and parameters instead of generic box labels.</li>
+                        <li>A simple, repeatable routine for warehouse-to-office supply that staff can follow easily.</li>
+                    </ul>
+                    <p class="muted" style="margin-top:1rem">This is an internal system, so the code and live data are not public.</p>
+                </div>
+
+                <div class="actions">
+                    <a class="btn" href="index.html#projects">&larr; All projects</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <span>&copy; 2026 Taras Furevych</span>
+            <span><a href="https://www.linkedin.com/in/taras-furevych" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://github.com/furevych" target="_blank" rel="noopener">GitHub</a> &middot; <a href="mailto:t.furevych@gmail.com">Email</a></span>
+        </div>
+    </footer>
+</body>
+</html>
